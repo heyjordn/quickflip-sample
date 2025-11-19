@@ -1,0 +1,91 @@
+- id: '1'
+  question: |-
+    ### Kubectl Logs
+    What is the kubectl log command that will show all previous logs for a pod?
+  answer: |-
+    ```bash
+    kubectl logs -f <pod_name>
+    ```
+
+    The `-f` flag follows the log output in real-time, similar to `tail -f`.
+  category: CloudNative
+- id: '2'
+  question: |-
+    ### Docker Build
+    What command builds a Docker image with a specific tag from the current directory?
+  answer: |-
+    ```bash
+    docker build -t <image_name>:<tag> .
+    ```
+
+    The `.` at the end specifies the current directory as the build context.
+  category: Docker
+- id: '3'
+  question: |-
+    ### Git Rebase
+    What is the difference between `git merge` and `git rebase`?
+  answer: |-
+    **Git Merge:**
+    - Creates a merge commit
+    - Preserves commit history
+    - Non-destructive operation
+
+    **Git Rebase:**
+    - Rewrites commit history
+    - Creates a linear history
+    - Can cause conflicts if used on shared branches
+  category: Git
+- id: '4'
+  question: |-
+    ### React Hooks
+    What is the correct way to update state that depends on the previous state value?
+  answer: |-
+    ```javascript
+    const [count, setCount] = useState(0);
+
+    // Correct way - using functional update
+    setCount(prevCount => prevCount + 1);
+
+    // Avoid this in most cases
+    setCount(count + 1);
+    ```
+
+    Functional updates ensure you're working with the most current state value.
+  category: React
+- id: '5'
+  question: |-
+    ### CSS Flexbox
+    How do you center an item both horizontally and vertically using Flexbox?
+  answer: |-
+    ```css
+    .container {
+      display: flex;
+      justify-content: center; /* horizontal */
+      align-items: center;     /* vertical */
+      min-height: 100vh;       /* full viewport height */
+    }
+    ```
+
+    Alternatively, you can use:
+    ```css
+    .container {
+      display: flex;
+      place-items: center;
+    }
+    ```
+  category: CSS
+- id: '6'
+  question: |-
+    ### JavaScript Promises
+    What is the difference between `Promise.all()` and `Promise.allSettled()`?
+  answer: |-
+    **Promise.all():**
+    - Fails fast - rejects immediately if any promise rejects
+    - Returns array of resolved values
+    - Best for when all promises must succeed
+
+    **Promise.allSettled():**
+    - Waits for all promises to complete
+    - Returns array of objects with status and value/reason
+    - Best for when you want results regardless of failures
+  category: JavaScript
